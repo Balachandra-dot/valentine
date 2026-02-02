@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Something Special...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing" class="page active">
+        <div class="content">
+            <h1 class="fade-in">Are you sure you want to enter?</h1>
+            <div class="button-container">
+                <button id="yes-btn" class="tricky-btn">Yes</button>
+                <button id="no-btn" class="tricky-btn">No</button>
+            </div>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Confusion Phase 1 -->
+    <div id="confusion-1" class="page">
+        <div class="content">
+            <h2 class="error-message">Oops... not here yet.</h2>
+            <button class="continue-btn" onclick="showConfusion2()">Trust me</button>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Confusion Phase 2 -->
+    <div id="confusion-2" class="page">
+        <div class="content">
+            <h2 class="error-message">You're too early.</h2>
+            <div id="countdown" class="countdown">3</div>
+            <button class="continue-btn" onclick="showConfusion3()">One more click</button>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Confusion Phase 3 -->
+    <div id="confusion-3" class="page">
+        <div class="content">
+            <h2 class="error-message">Almost there...</h2>
+            <button class="continue-btn" onclick="showQuiz()">Keep going</button>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quiz" class="page">
+        <div class="content">
+            <h2>Quick question...</h2>
+            <div id="quiz-container">
+                <p id="quiz-question">What's the cutest thing about puzzles?</p>
+                <div class="quiz-options">
+                    <button class="quiz-btn" onclick="quizAnswer(1)">They make you think</button>
+                    <button class="quiz-btn" onclick="quizAnswer(2)">They're confusing</button>
+                    <button class="quiz-btn" onclick="quizAnswer(3)">The journey matters</button>
+                </div>
+            </div>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Heart Animation Section -->
+    <div id="heart-animation" class="page">
+        <div class="content">
+            <h2>Watch this...</h2>
+            <div class="heart-container">
+                <div id="animated-heart" class="heart">❤️</div>
+            </div>
+            <button class="continue-btn" onclick="breakHeart()">Click me</button>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Confusion Slider -->
+    <div id="confusion-slider" class="page">
+        <div class="content">
+            <h2>How confused are you right now?</h2>
+            <div class="slider-container">
+                <input type="range" id="confusion-range" min="0" max="100" value="50" class="slider">
+                <div class="slider-labels">
+                    <span>Not at all</span>
+                    <span>Very confused</span>
+                </div>
+            </div>
+            <button class="continue-btn" onclick="showBuildUp()">Continue</button>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Emotional Build-Up -->
+    <div id="build-up" class="page">
+        <div class="content">
+            <div id="build-up-messages">
+                <p class="build-up-text fade-in-delay">This wasn't random...</p>
+                <p class="build-up-text fade-in-delay">Every click brought you closer...</p>
+                <p class="build-up-text fade-in-delay">There's something I've been wanting to say...</p>
+            </div>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <!-- Final Confession -->
+    <div id="confession" class="page">
+        <div class="content">
+            <h1 id="confession-text" class="confession-main">I like you. A lot.</h1>
+            <h2 id="valentine-question" class="confession-question">Will you be my Valentine?</h2>
+            <div id="heart-explosion"></div>
+            <div class="button-container">
+                <button id="final-yes" class="final-btn">Yes! ❤️</button>
+                <button id="final-no" class="final-btn tricky">No</button>
+            </div>
+        </div>
+        <div class="hearts-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
